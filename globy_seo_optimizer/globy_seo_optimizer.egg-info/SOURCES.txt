@@ -1,0 +1,12 @@
+setup.py
+globy_seo_optimizer.egg-info/PKG-INFO
+globy_seo_optimizer.egg-info/SOURCES.txt
+globy_seo_optimizer.egg-info/dependency_links.txt
+globy_seo_optimizer.egg-info/requires.txt
+globy_seo_optimizer.egg-info/top_level.txt
+processors/__init__.py
+processors/fix_render_blocking.py
+processors/font_display.py
+processors/image_delivery.py
+processors/optimize_js.py
+processors/purge_css.py

@@ -1,0 +1,15 @@
+beautifulsoup4>=4.12.0
+html5lib>=1.1
+lxml>=4.9.0
+
+
+How to Use It
+
+Place this file in the root of your project folder (globy_seo_optimizer/).
+
+Then, in the terminal, run:
+
+pip install -r requirements.txt
+
+
+This will automatically install all the packages your SEO optimizer needs to work perfectly on any machine.

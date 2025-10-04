@@ -1,0 +1,6 @@
+Metadata-Version: 2.2
+Name: globy_seo_optimizer
+Version: 0.1
+Requires-Dist: beautifulsoup4
+Requires-Dist: pillow
+Dynamic: requires-dist
